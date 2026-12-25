@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T01:09:55.507670+00:00",
+  "generatedAt": "2026-12-25T01:04:20.817985+00:00",
   "singers": {
     "lim-young-woong": [
       "oQW9lY1ZAJA",
       "yEHkBifsHPY",
+      "sHqFqWDviBg",
       "xuexbvO29Gk",
       "d6rrtRhN9YM",
-      "sHqFqWDviBg",
-      "30hZXHeB85U",
-      "2WGc-5VdoGw",
       "LKQ-18LoFQk",
-      "tJut2wIsC1w",
+      "2WGc-5VdoGw",
+      "30hZXHeB85U",
       "TMfvkhkALbU",
+      "tJut2wIsC1w",
       "sFK89gemgKM",
       "4jXLHKMRA-E"
     ],
@@ -29,25 +29,25 @@
       "cE65LD82Kkw",
       "WGTrgrmalxE",
       "S5gJciGq9SI",
-      "I_R8A7Caf6Y",
-      "3uED8yPWfaQ"
+      "I_R8A7Caf6Y"
     ],
     "song-ga-in": [
       "cRPDH72WP8c",
       "EOrDQF6YdT8",
-      "Cz_HTS8Sr2w",
+      "UtnRGODFyVo",
+      "WCqpY6gghJk",
       "to7nIrcWHHo",
+      "vtq4W8bp8B0",
       "mhKv8cylfsk",
       "f1jomAOBQTE",
-      "WCqpY6gghJk",
-      "vtq4W8bp8B0",
-      "UtnRGODFyVo"
+      "Cz_HTS8Sr2w"
     ],
     "na-hoon-a": [
       "WW1v9-usl74",
       "DBlVOo96w5Q",
       "IONYz6LNZgA",
-      "5uPLL5ctVeA"
+      "NL2W7DKzZV4",
+      "QElBrMTQXdo"
     ],
     "joo-hyun-mi": [
       "siKZMFkIIwY"
@@ -57,13 +57,11 @@
       "v7y4kOTt_70"
     ],
     "jeong-dong-won": [
+      "KJeohosstX8",
       "S0QU8-nKQnY",
-      "t9rI88TTNzc",
       "xzz_MDGZeBI",
-      "ymsc-Y19MTk",
-      "cFi1jWjfKuM",
-      "SqDdVNNoZr4",
-      "RcJMPMH3sw8"
+      "t9rI88TTNzc",
+      "ymsc-Y19MTk"
     ],
     "hong-ja": [
       "nChfBBMbJZ8",
@@ -82,9 +80,9 @@
       "3vni60bh-DA",
       "NN_XlFpiVOU",
       "pSRd79GCdmE",
-      "TUdKuQ0HeAw",
       "NmFxACudWCA",
-      "bQciLQ4bq6A",
+      "dSweSaJpyMs",
+      "TUdKuQ0HeAw",
       "L6r9uoe7zDg",
       "dGW6jKhpo5M"
     ],
@@ -95,38 +93,41 @@
       "w4PrE53jmqw",
       "JbKmyUwu0EA",
       "YFY6nOWzMbA",
-      "hdp08MbaT1E",
       "MRElUy0-mQA",
       "dLFpN-5tk5c",
-      "C-ekQcf8PfE",
       "gwHRIi7rKx4",
+      "C-ekQcf8PfE",
+      "hdp08MbaT1E",
       "rw9tFCiZrkA"
     ],
     "seol-un-do": [
       "xnKsDmx4HbM",
       "RikgmODU33Y",
-      "sqEI3eJ9OtM",
       "NPHKlJIfXCg",
       "WJLvnwHVZLY",
-      "oM4cPK1VlXk",
       "zk6PhLvDKCE",
-      "c_BdJsd88Tc",
+      "sqEI3eJ9OtM",
+      "oM4cPK1VlXk",
       "ICwvMfJkobU",
       "EznypLbJFzM",
-      "AiRtNST8JV4",
-      "EoUR-8Bq0l4"
+      "c_BdJsd88Tc",
+      "EoUR-8Bq0l4",
+      "FdYqePyNV4g"
     ],
     "kim-heung-kook": [
       "FvRjJJG5RCE",
       "HhdZSe_lUBM",
       "XAY7Fw5pud0",
-      "7QHsA9GT7wo",
-      "ALeFEATldY0",
       "GtcpKEJusNw",
+      "7QHsA9GT7wo",
       "SkHPHH5gN70",
-      "iskkvCdYVWg"
+      "ALeFEATldY0",
+      "iskkvCdYVWg",
+      "CRNlH0pLc0E",
+      "K3nk3sVQ1_I"
     ],
     "nam-jin": [
+      "TxMwbZogiTk",
       "L81aJI-S1uA",
       "iwwCIFSO7lc",
       "ZhbTm5r_z3k",
@@ -135,18 +136,21 @@
       "4E965DnbNYg"
     ],
     "cho-yong-pil": [
-      "jvp_q3SIuvw",
-      "y6pccZYeuBY",
-      "J_067MeuFUw",
-      "PKe1812FTh4",
-      "SLWfFDr76GY",
       "bo_dfa1p950",
+      "J_067MeuFUw",
+      "dSmQDOk3U-4",
+      "u42VwB-faVA",
+      "AMOp7feuJB4",
+      "eGC5_DHWPh8",
+      "PKe1812FTh4",
+      "jvp_q3SIuvw",
+      "SLWfFDr76GY",
       "QDc7D_HVSfQ",
-      "VzVig1HuAYw",
-      "BB5zhl2Qjsg",
-      "HTSDyhg9x8I"
+      "9Bn91NlZdQw",
+      "VzVig1HuAYw"
     ],
     "moon-hee-ok": [
+      "PUqW40GWr0A",
       "VeMGClbFVEg",
       "nPNxUegHwDU",
       "_K6opyUx7kc",
@@ -154,39 +158,38 @@
       "dJNcUNAD41E",
       "XkfVkJ7Gay4",
       "j6pV-wqdFu4",
-      "b2rjoe5wMRE",
-      "WHsTwoeQgKQ",
-      "nULij_K0t24",
       "WhG-BUdumBc",
+      "WHsTwoeQgKQ",
+      "b2rjoe5wMRE",
       "HgH_E3uiBX4"
     ],
     "choi-jin-hee": [
-      "Gkgs6Z5XTMI",
+      "nR8AJ1I5mac",
+      "BVWzd661qu0",
       "vG1TJct01nY",
+      "Gkgs6Z5XTMI",
       "2Fjq6_I8D5s",
+      "MNRAydYQeEA",
+      "lWf4q2-dYbg",
+      "S5-4hQLP1mQ",
       "np-S9P0wZ90",
       "OeiAw8ScPss",
-      "S5-4hQLP1mQ",
       "XKQlbS8BZ3Q",
-      "0LYbQOYrRpw",
-      "SAOe7GUYVyA",
-      "HysCQ01FULQ",
-      "porRM5Httbg",
-      "kOdCFm6cG6w"
+      "0LYbQOYrRpw"
     ],
     "patti-kim": [
       "YqxwIB0-HOA",
       "uAZsjJX_e0E",
-      "1IoymubBdQE",
       "rEMJqz7V1_s",
+      "1IoymubBdQE",
+      "3woCcfTB_30",
       "fXPOQGN2sME",
+      "y3Qnb_97Mks",
       "K8tShoRSYqo",
       "FVw5grCWfPA",
+      "gAWkKfIJOa8",
       "KxsBeuXqnws",
-      "3woCcfTB_30",
-      "zcGTaWz1-PQ",
-      "TBCLiQSy85M",
-      "y3Qnb_97Mks"
+      "ju0SDaZcO4U"
     ],
     "na-mi": [
       "4h4ZLDvpwOQ",
@@ -195,24 +198,26 @@
       "Vgjl6lEeBPc",
       "InmwW-NB7j0",
       "JkaXpvxA37E",
-      "Qo5ersmTuJ0",
-      "nFQIdOj1fk8",
       "hYQX26ZR1dM",
-      "cx1_PeLfiys",
+      "nFQIdOj1fk8",
       "GZkoJT1tW08",
-      "OflzrBPOkX0"
+      "Qo5ersmTuJ0",
+      "cx1_PeLfiys",
+      "aR3ptvdIU2g"
     ]
   },
   "categories": {
     "ballad": [
-      "4VysJ-p6Olk",
-      "73hpW0Lr4To",
-      "n8Duupq6bwA",
-      "kRhzvWQFdsQ",
-      "n4FWvyG3vu8",
+      "fIcad3FU1Gw",
       "uuAGcNWRI8s",
+      "4VysJ-p6Olk",
+      "kRhzvWQFdsQ",
+      "n8Duupq6bwA",
+      "LXLHE4r5jZI",
       "K_TozLuF0J8",
-      "fIcad3FU1Gw"
+      "73hpW0Lr4To",
+      "n4FWvyG3vu8",
+      "2xmpiLaZnI0"
     ],
     "upbeat": [
       "qeLK_vCXavs",
@@ -220,39 +225,31 @@
       "aJOFt-kE-UI"
     ],
     "classic": [
-      "TQj6_UbnHSQ",
-      "Yt7p6GM53ok"
+      "Yt7p6GM53ok",
+      "TQj6_UbnHSQ"
     ],
     "latest": [
+      "wQfY7coCNhU",
       "d6rrtRhN9YM",
-      "Qe8fa4b5xNU",
-      "6NziWikAG9M",
-      "jHQF6OeLlB4",
       "-q_S27LbNKU",
-      "V2V9-9VhYJo",
-      "KGK2KZOFAPE",
-      "Jxgbfc89hNI",
-      "L8ZnXgbyUuc",
-      "qeLK_vCXavs",
-      "FiRu71C2hSY",
-      "ADPX3xuYE28"
+      "jHQF6OeLlB4"
     ],
     "bedtime": [
-      "cdmtx8S86f0"
+      "19oT04OuBhg"
     ],
     "morning": [
       "VL7vp18Qyos",
-      "BvSc4bj2Mgc",
-      "ejBihDmd2ok",
       "L8ZnXgbyUuc",
       "d6rrtRhN9YM",
-      "e7aifqKmjI8",
-      "6xd4basMnxw",
-      "60I-cP9XwrU",
+      "BvSc4bj2Mgc",
+      "yZOGnRcTjRQ",
+      "yEHkBifsHPY",
+      "ejBihDmd2ok",
       "ImuWa3SJulY",
+      "6xd4basMnxw",
+      "jP2J0qnFtV4",
       "5LeeLaLD1gY",
-      "FB3RYS62QeQ",
-      "Zyw0rCZYnZE"
+      "on-8o8llhzk"
     ]
   },
   "playlists": {
@@ -260,15 +257,15 @@
       "E0ZHXVp_wUE",
       "V2V9-9VhYJo",
       "EOrDQF6YdT8",
-      "-q_S27LbNKU",
       "Qe8fa4b5xNU",
       "KGK2KZOFAPE",
+      "-q_S27LbNKU",
       "Jxgbfc89hNI",
       "L8ZnXgbyUuc",
+      "EyyTSwHhFVo",
       "1mU8GRo46uU",
       "uh_DpK2xFiE",
-      "pTziJ4RaYnk",
-      "BS7tz2rAOSA"
+      "pTziJ4RaYnk"
     ],
     "bedtime": [
       "Jxgbfc89hNI",
@@ -276,23 +273,21 @@
       "03tKh-FhkfY",
       "D-2C0dEM71U",
       "cWvE3P6AWSA",
-      "AHS2dDcvrtg",
+      "vnTFdNZQ0UQ",
       "6fkEIAgDLbU",
       "bArYBuSvroE",
-      "T_a22DRqA7w",
-      "vnTFdNZQ0UQ",
       "cZlYeU3tRks",
       "uAdDZUrWIZc"
     ],
     "drive": [
       "xRbPAVnqtcs",
       "OIEZL0gf5dw",
-      "cr5L0mAqUkg",
+      "V6hj8x64vUU",
       "jo4-ER-_zMk",
+      "cr5L0mAqUkg",
       "WV7E6FubkRE",
       "BSluKSgTcjc",
       "l4FpcvkLRIs",
-      "FRAkBUz0ypk",
       "oF_DgoslTbM"
     ],
     "morning": [
@@ -300,13 +295,13 @@
       "MfAA0pD9XTE",
       "hRxGmUCBi0Q",
       "jeqdYqsrsA0",
-      "ynQBSjAtbrw",
-      "T1fdlthH7Fw",
-      "QiDogWwyL_M",
       "mz9-2Pl-nRo",
+      "ynQBSjAtbrw",
+      "QiDogWwyL_M",
+      "T1fdlthH7Fw",
       "cplMdANSttY",
       "WOT0ShTQ8m8",
-      "qD2rcfdUtbI",
+      "h8si6jLpCeo",
       "bf_VkU90zPU"
     ],
     "classic-legends": [
